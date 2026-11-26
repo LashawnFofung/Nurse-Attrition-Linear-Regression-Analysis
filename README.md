@@ -1,7 +1,6 @@
-<div align="center">
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/readme-header-dark.svg"><img src="assets/readme/readme-header-light.svg" width="880" alt="Nurse Attrition Analysis: participation explains 75% of the variation in attrition."></picture></p>
 
-# 🩺 Nurse Attrition Analysis
-### Is a hospital's well-being program linked to lower nurse turnover?
+<div align="center">
 
 **Linear Regression · Excel · Healthcare Analytics** · MBA, Data-Driven Decision Making
 
@@ -10,6 +9,25 @@
 [![Data Portfolio](https://img.shields.io/badge/Data_Portfolio-View-6E40C9?style=flat&logo=github&logoColor=white)](https://github.com/LashawnFofung/Data-Analysis-Portfolio)
 
 </div>
+
+## Quick Tour
+
+Dark blue cards are the findings.
+
+<table>
+<tr>
+<td><a href="#the-question"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-01-the-question-dark.svg"><img src="assets/readme/card-01-the-question-light.svg" width="420" alt="The Question: Keep funding the program?. Question."></picture></a></td>
+<td><a href="#data"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-02-data-dark.svg"><img src="assets/readme/card-02-data-light.svg" width="420" alt="Data: 36 months of monthly rates. Data."></picture></a></td>
+</tr>
+<tr>
+<td><a href="#method"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-03-method-dark.svg"><img src="assets/readme/card-03-method-light.svg" width="420" alt="Method: Simple linear regression. Method."></picture></a></td>
+<td><a href="#results"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-04-results-dark.svg"><img src="assets/readme/card-04-results-light.svg" width="420" alt="Results: 75% explained, p &lt; 0.001. Result."></picture></a></td>
+</tr>
+<tr>
+<td><a href="#what-it-means"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-05-what-it-means-dark.svg"><img src="assets/readme/card-05-what-it-means-light.svg" width="420" alt="What It Means: +10 points, about −0.8 attrition. Result."></picture></a></td>
+<td><a href="#recommendations"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-06-recommendations-dark.svg"><img src="assets/readme/card-06-recommendations-light.svg" width="420" alt="Recommendations: For the executive council. Decision."></picture></a></td>
+</tr>
+</table>
 
 ---
 
@@ -139,3 +157,7 @@ A healthcare system facing nurse shortages launched an **Employee Well-being Pro
 **Lashawn Fofung** · Technical Product Manager · [LinkedIn](https://www.linkedin.com/in/lashawnfofung/) · [Data Portfolio](https://github.com/LashawnFofung/Data-Analysis-Portfolio) · [All Projects](https://github.com/LashawnFofung/LashawnFofung-Portfolio)
 
 </div>
+
+---
+
+<p align="center"><sub>Built by Lashawn Fofung · LF™ · Learn. Apply. Grow. Repeat.</sub></p>
